@@ -1,0 +1,3 @@
+app:
+  jwtSecret: ${JWT_SECRET}
+  jwtExpirationInMs: 86400000
